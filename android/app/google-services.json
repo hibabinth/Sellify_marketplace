@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218027613858",
+    "project_id": "sellify-bdfd3",
+    "storage_bucket": "sellify-bdfd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218027613858:android:b9f536ccfa7ae17ef801fb",
+        "android_client_info": {
+          "package_name": "com.example.sellify_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCzNk6FX9ccPXzlfR8Px4O6hophi8kdWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
