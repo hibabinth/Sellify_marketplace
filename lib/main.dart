@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:provider/provider.dart';
 import 'package:sellify_app/core/config/app_config.dart';
 import 'package:sellify_app/core/constants/app_strings.dart';
@@ -14,6 +15,7 @@ final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load(fileName: ".env"); // ADD THIS LINE FIRST
 
   await Supabase.initialize(
     url: AppConfig.supabaseUrl,
